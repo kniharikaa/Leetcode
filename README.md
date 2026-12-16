@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/kniharikaa/Leetcode/tree/master/0048-rotate-image) |
 | [0074-search-a-2d-matrix](https://github.com/kniharikaa/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kniharikaa/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/kniharikaa/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Trie
 |  |
 | ------- |
@@ -95,4 +96,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/kniharikaa/Leetcode/tree/master/0016-3sum-closest) |
 | [0242-valid-anagram](https://github.com/kniharikaa/Leetcode/tree/master/0242-valid-anagram) |
+## Dynamic Programming
+|  |
+| ------- |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/kniharikaa/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 <!---LeetCode Topics End-->
