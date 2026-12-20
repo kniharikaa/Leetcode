@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/kniharikaa/Leetcode/tree/master/0048-rotate-image) |
 | [0074-search-a-2d-matrix](https://github.com/kniharikaa/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kniharikaa/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [2104-sum-of-subarray-ranges](https://github.com/kniharikaa/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/kniharikaa/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Trie
 |  |
@@ -100,4 +101,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/kniharikaa/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/kniharikaa/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/kniharikaa/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
