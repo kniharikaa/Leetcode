@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/kniharikaa/Leetcode/tree/master/0061-rotate-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/kniharikaa/Leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0086-partition-list](https://github.com/kniharikaa/Leetcode/tree/master/0086-partition-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/kniharikaa/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/kniharikaa/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/kniharikaa/Leetcode/tree/master/0237-delete-node-in-a-linked-list) |
 ## Recursion
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/kniharikaa/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0061-rotate-list](https://github.com/kniharikaa/Leetcode/tree/master/0061-rotate-list) |
 | [0086-partition-list](https://github.com/kniharikaa/Leetcode/tree/master/0086-partition-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/kniharikaa/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kniharikaa/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/kniharikaa/Leetcode/tree/master/0234-palindrome-linked-list) |
 ## Hash Table
@@ -57,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/kniharikaa/Leetcode/tree/master/0012-integer-to-roman) |
 | [0076-minimum-window-substring](https://github.com/kniharikaa/Leetcode/tree/master/0076-minimum-window-substring) |
+| [0160-intersection-of-two-linked-lists](https://github.com/kniharikaa/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0242-valid-anagram](https://github.com/kniharikaa/Leetcode/tree/master/0242-valid-anagram) |
 ## Sliding Window
 |  |
